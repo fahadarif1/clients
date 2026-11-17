@@ -6,21 +6,15 @@ const servicePanels = [
       <li class="flex gap-3" data-tsd-source="/src/routes/index.tsx:162:65">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 shrink-0" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:162:100">
           <path d="M20 6 9 17l-5-5"></path>
-        </svg>
-        Start and structure your business with confidence
-      </li>
+       </svg>Defense and representation in criminal proceedings</li>
       <li class="flex gap-3" data-tsd-source="/src/routes/index.tsx:162:65">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 shrink-0" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:162:100">
           <path d="M20 6 9 17l-5-5"></path>
-        </svg>
-        Ongoing legal support as your company grows
-      </li>
+     </svg>Assistance with FIA, NCCIA, and cybercrime cases</li>
       <li class="flex gap-3" data-tsd-source="/src/routes/index.tsx:162:65">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 shrink-0" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:162:100">
           <path d="M20 6 9 17l-5-5"></path>
-        </svg>
-        Contracts, compliance and risk management
-      </li>
+       </svg>Bail applications, case preparation, and court hearings</li>
     </ul>
     <div class="mt-6 flex flex-wrap gap-2" data-tsd-source="/src/routes/index.tsx:163:21">
       <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Business Formation</span>
@@ -48,26 +42,69 @@ const servicePanels = [
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 shrink-0" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:162:100">
           <path d="M20 6 9 17l-5-5"></path>
         </svg>
-        Compassionate guidance during difficult times
+      Representation in civil suits and court proceedings
       </li>
       <li class="flex gap-3" data-tsd-source="/src/routes/index.tsx:162:65">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 shrink-0" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:162:100">
           <path d="M20 6 9 17l-5-5"></path>
         </svg>
-        Protecting your family and children's best interests
+       Handling contractual disputes and recovery claims
+
       </li>
       <li class="flex gap-3" data-tsd-source="/src/routes/index.tsx:162:65">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 shrink-0" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:162:100">
           <path d="M20 6 9 17l-5-5"></path>
         </svg>
-        Clear, practical solutions for a brighter future
+      Preparation of legal notices, pleadings, and petitions
+
       </li>
     </ul>
     <div class="mt-6 flex flex-wrap gap-2" data-tsd-source="/src/routes/index.tsx:163:21">
-      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Divorce</span>
+      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83"> Civil Litigation</span>
+      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83"> Contract Disputes</span>
+      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83"> Recovery Claims</span>
+      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83"> Court Proceedings</span>
+    </div>
+    <a href="#contact" class="mt-6 inline-flex items-center gap-2 rounded-full bg-cream-foreground px-5 py-3 text-sm font-semibold text-cream" data-tsd-source="/src/routes/index.tsx:164:21">
+      See Details 
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right h-4 w-4" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:164:176">
+        <path d="M7 7h10v10"></path>
+        <path d="M7 17 17 7"></path>
+      </svg>
+    </a>
+  </div>
+  <div class="grid grid-cols-2 gap-4" data-tsd-source="/src/routes/index.tsx:166:19">
+    <img alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95" src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&amp;w=1000&amp;auto=format&amp;fit=crop">
+    <img alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95" src="https://images.unsplash.com/photo-1450133064473-71024230f91b?q=80&amp;w=1000&amp;auto=format&amp;fit=crop">
+  </div>
+  `,
+  `
+  <div data-tsd-source="/src/routes/index.tsx:161:19">
+    <ul class="space-y-3" data-tsd-source="/src/routes/index.tsx:162:21">
+      <li class="flex gap-3" data-tsd-source="/src/routes/index.tsx:162:65">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 shrink-0" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:162:100">
+          <path d="M20 6 9 17l-5-5"></path>
+        </svg>
+      Representation in divorce, khula, and separation cases
+      </li>
+      <li class="flex gap-3" data-tsd-source="/src/routes/index.tsx:162:65">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 shrink-0" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:162:100">
+          <path d="M20 6 9 17l-5-5"></path>
+        </svg>
+      Assistance with child custody and guardianship matters
+      </li>
+      <li class="flex gap-3" data-tsd-source="/src/routes/index.tsx:162:65">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 shrink-0" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:162:100">
+          <path d="M20 6 9 17l-5-5"></path>
+        </svg>
+        Handling maintenance claims and family court proceedings
+      </li>
+    </ul>
+    <div class="mt-6 flex flex-wrap gap-2" data-tsd-source="/src/routes/index.tsx:163:21">
+      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83"> Divorce</span>
+      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Khula</span>
       <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Child Custody</span>
-      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Spousal Support</span>
-      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Mediation</span>
+      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83"> Family Disputes</span>
     </div>
     <a href="#contact" class="mt-6 inline-flex items-center gap-2 rounded-full bg-cream-foreground px-5 py-3 text-sm font-semibold text-cream" data-tsd-source="/src/routes/index.tsx:164:21">
       See Details 
@@ -89,25 +126,27 @@ const servicePanels = [
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 shrink-0" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:162:100">
           <path d="M20 6 9 17l-5-5"></path>
         </svg>
-        Strong defense for your rights and freedom
+      Representation in property ownership and possession disputes
       </li>
       <li class="flex gap-3" data-tsd-source="/src/routes/index.tsx:162:65">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 shrink-0" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:162:100">
           <path d="M20 6 9 17l-5-5"></path>
         </svg>
-        Thorough case analysis and strategic planning
+        Review of property agreements and ownership documents
       </li>
       <li class="flex gap-3" data-tsd-source="/src/routes/index.tsx:162:65">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 shrink-0" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:162:100">
           <path d="M20 6 9 17l-5-5"></path>
         </svg>
-        Dedicated representation at every stage
+      Assistance with inheritance, partition, and land disputes
+
       </li>
     </ul>
     <div class="mt-6 flex flex-wrap gap-2" data-tsd-source="/src/routes/index.tsx:163:21">
-      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Felony Defense</span>
-      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Misdemeanors</span>
-      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">DUI / DWI</span>
+      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Property Disputes</span>
+      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Ownership Rights</span>
+      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83"> Land Matters</span>
+      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Property Litigation</span>
     </div>
     <a href="#contact" class="mt-6 inline-flex items-center gap-2 rounded-full bg-cream-foreground px-5 py-3 text-sm font-semibold text-cream" data-tsd-source="/src/routes/index.tsx:164:21">
       See Details 
@@ -129,26 +168,26 @@ const servicePanels = [
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 shrink-0" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:162:100">
           <path d="M20 6 9 17l-5-5"></path>
         </svg>
-        Relentless courtroom representation in high-stakes disputes
+       Assistance with company formation and registration
       </li>
       <li class="flex gap-3" data-tsd-source="/src/routes/index.tsx:162:65">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 shrink-0" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:162:100">
           <path d="M20 6 9 17l-5-5"></path>
         </svg>
-        Tailored arbitration and settlement strategies
+       Drafting and reviewing business contracts and agreements
       </li>
       <li class="flex gap-3" data-tsd-source="/src/routes/index.tsx:162:65">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 shrink-0" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:162:100">
           <path d="M20 6 9 17l-5-5"></path>
         </svg>
-        Protecting commercial assets, reputation, and rights
+       Representation in corporate and commercial disputes
       </li>
     </ul>
     <div class="mt-6 flex flex-wrap gap-2" data-tsd-source="/src/routes/index.tsx:163:21">
-      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Commercial Litigation</span>
-      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Breach of Contract</span>
-      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Arbitration</span>
-      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Appeals</span>
+      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Company Registration</span>
+      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Business Contracts</span>
+      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Corporate Advisory</span>
+       <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Commercial Disputes</span>
     </div>
     <a href="#contact" class="mt-6 inline-flex items-center gap-2 rounded-full bg-cream-foreground px-5 py-3 text-sm font-semibold text-cream" data-tsd-source="/src/routes/index.tsx:164:21">
       See Details 
@@ -170,25 +209,26 @@ const servicePanels = [
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 shrink-0" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:162:100">
           <path d="M20 6 9 17l-5-5"></path>
         </svg>
-        Support for commercial and residential closings
+   Filing and representation in constitutional petitions
       </li>
       <li class="flex gap-3" data-tsd-source="/src/routes/index.tsx:162:65">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 shrink-0" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:162:100">
           <path d="M20 6 9 17l-5-5"></path>
         </svg>
-        Title examinations, zoning, and permit clearance
+    Assistance in matters involving fundamental rights
       </li>
       <li class="flex gap-3" data-tsd-source="/src/routes/index.tsx:162:65">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 shrink-0" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:162:100">
           <path d="M20 6 9 17l-5-5"></path>
         </svg>
-        Decisive resolution of boundary, lease, and land disputes
+      Challenging unlawful actions of public authorities
       </li>
     </ul>
     <div class="mt-6 flex flex-wrap gap-2" data-tsd-source="/src/routes/index.tsx:163:21">
-      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Commercial Closings</span>
-      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Zoning &amp; Land Use</span>
-      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Title Insurance</span>
+      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Constitutional Petitions</span>
+      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Fundamental Rights</span>
+      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Judicial Review</span>
+      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">High Court</span>
     </div>
     <a href="#contact" class="mt-6 inline-flex items-center gap-2 rounded-full bg-cream-foreground px-5 py-3 text-sm font-semibold text-cream" data-tsd-source="/src/routes/index.tsx:164:21">
       See Details 
@@ -210,66 +250,27 @@ const servicePanels = [
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 shrink-0" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:162:100">
           <path d="M20 6 9 17l-5-5"></path>
         </svg>
-        Preserve your wealth and secure your family's legacy
+       Representation in tax appeals and related proceedings
       </li>
       <li class="flex gap-3" data-tsd-source="/src/routes/index.tsx:162:65">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 shrink-0" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:162:100">
           <path d="M20 6 9 17l-5-5"></path>
         </svg>
-        Customized wills, trusts, and asset protection strategies
+        Assistance with NTN and sales tax registration
       </li>
       <li class="flex gap-3" data-tsd-source="/src/routes/index.tsx:162:65">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 shrink-0" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:162:100">
           <path d="M20 6 9 17l-5-5"></path>
         </svg>
-        Smooth probate administration and guardianship planning
+       Handling tax disputes and regulatory compliance matters
+
       </li>
     </ul>
     <div class="mt-6 flex flex-wrap gap-2" data-tsd-source="/src/routes/index.tsx:163:21">
-      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Wills &amp; Trusts</span>
-      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Probate</span>
-      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Asset Protection</span>
-      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Power of Attorney</span>
-    </div>
-    <a href="#contact" class="mt-6 inline-flex items-center gap-2 rounded-full bg-cream-foreground px-5 py-3 text-sm font-semibold text-cream" data-tsd-source="/src/routes/index.tsx:164:21">
-      See Details 
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right h-4 w-4" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:164:176">
-        <path d="M7 7h10v10"></path>
-        <path d="M7 17 17 7"></path>
-      </svg>
-    </a>
-  </div>
-  <div class="grid grid-cols-2 gap-4" data-tsd-source="/src/routes/index.tsx:166:19">
-    <img alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95" src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&amp;w=1000&amp;auto=format&amp;fit=crop">
-    <img alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95" src="https://images.unsplash.com/photo-1450133064473-71024230f91b?q=80&amp;w=1000&amp;auto=format&amp;fit=crop">
-  </div>
-  `,
-  `
-  <div data-tsd-source="/src/routes/index.tsx:161:19">
-    <ul class="space-y-3" data-tsd-source="/src/routes/index.tsx:162:21">
-      <li class="flex gap-3" data-tsd-source="/src/routes/index.tsx:162:65">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 shrink-0" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:162:100">
-          <path d="M20 6 9 17l-5-5"></path>
-        </svg>
-        Fair workplace advocacy for employers and employees
-      </li>
-      <li class="flex gap-3" data-tsd-source="/src/routes/index.tsx:162:65">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 shrink-0" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:162:100">
-          <path d="M20 6 9 17l-5-5"></path>
-        </svg>
-        Drafting executive agreements, NDAs, and severance packages
-      </li>
-      <li class="flex gap-3" data-tsd-source="/src/routes/index.tsx:162:65">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 shrink-0" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:162:100">
-          <path d="M20 6 9 17l-5-5"></path>
-        </svg>
-        Resolution of wrongful termination and compliance claims
-      </li>
-    </ul>
-    <div class="mt-6 flex flex-wrap gap-2" data-tsd-source="/src/routes/index.tsx:163:21">
-      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Employment Contracts</span>
-      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Workplace Compliance</span>
-      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Severance &amp; NDAs</span>
+      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Tax Appeals</span>
+      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Tax Disputes</span>
+      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">NTN Registration</span>
+      <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83"> Sales Tax</span>
     </div>
     <a href="#contact" class="mt-6 inline-flex items-center gap-2 rounded-full bg-cream-foreground px-5 py-3 text-sm font-semibold text-cream" data-tsd-source="/src/routes/index.tsx:164:21">
       See Details 

@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Wajahat Ali — Attorney at Law</title>
+    <meta name="description" content="" 
+        content="Trusted legal counsel for growing businesses. Business, family, criminal, civil and real estate law.">
+    <meta property="og:title" content="Wajahat Ali — Attorney at Law">
+    <meta property="og:description" content="Trusted legal counsel for growing businesses.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+
+       <script src="script.js" defer></script>
+
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="font-sans antialiased">
+    <main class="bg-background text-foreground overflow-x-hidden" data-tsd-source="/src/routes/index.tsx:67:5">
+        
+        <!-- Header -->
+        <header class="fixed inset-x-0 top-0 z-50 flex items-center justify-between px-6 py-5 md:px-24"
+            data-tsd-source="/src/routes/index.tsx:69:7">
+            
+            <a aria-label="Home" data-tsd-source="/src/routes/index.tsx:70:9" href="#top">
+                <svg aria-hidden="true" class="lucide lucide-gavel h-9 w-9 text-primary" data-tsd-source="/src/routes/index.tsx:70:42"
+                    fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                    stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="m14 13-8.381 8.38a1 1 0 0 1-3.001-3l8.384-8.381"></path>
+                    <path d="m16 16 6-6"></path>
+                    <path d="m21.5 10.5-8-8"></path>
+                    <path d="m8 8 6-6"></path>
+                    <path d="m8.5 7.5 8 8"></path>
+                </svg>
+            </a>
+
+            <!-- Menu Button (Click to open overlay) -->
+            <button id="open-menu" class="flex items-center gap-3 font-display text-2xl uppercase cursor-pointer"
+                data-tsd-source="/src/routes/index.tsx:71:9">
+                Menu 
+                <svg aria-hidden="true" class="lucide lucide-menu h-6 w-6" data-tsd-source="/src/routes/index.tsx:72:16" fill="none"
+                    height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4 5h16"></path>
+                    <path d="M4 12h16"></path>
+                    <path d="M4 19h16"></path>
+                </svg>
+            </button>
+        </header>
+
+        <!-- Full-Screen Navigation Menu Overlay (Initially Hidden) -->
+        <div id="menu" class="fixed inset-0 z-50 flex flex-col bg-background p-6 md:px-24 py-5 hidden overflow-y-auto">
+            
+            <!-- Close Button -->
+            <button type="button" id="close-menu" class="ml-auto flex items-center gap-2 font-display text-2xl uppercase cursor-pointer" aria-label="Close menu">
+                Close ×
+            </button>
+
+            <!-- Navigation Links -->
+            <nav class="mt-12 flex flex-col gap-4">
+                
+                <!-- About -->
+             <div class="flex flex-col">
+                    <a class="font-display text-6xl uppercase transition-colors hover:text-primary md:text-8xl" href="./">Home</a>
+                </div>
+
+
+                <div class="flex flex-col">
+                    <a class="font-display text-6xl uppercase transition-colors hover:text-primary md:text-8xl" href="about-us.html">About</a>
+                </div>
+
+                <!-- Services with Dropdown -->
+                <div class="flex flex-col menu-item">
+                    <a class="font-display text-6xl uppercase transition-colors hover:text-primary md:text-8xl flex items-center justify-between" href="#" data-has-sub="true">
+                        <span>Services</span>
+                        <span class="arrow transition-transform duration-300 text-4xl">↓</span>
+                    </a>
+                    
+                    <!-- Sub-services Dropdown -->
+                    <div class="submenu hidden ml-4 mt-2 flex-col gap-2">
+                              <a class="font-display text-2xl uppercase text-gray-400 hover:text-primary md:text-3xl" href="Criminal-Law.html">Criminal Law</a>
+                                <a class="font-display text-2xl uppercase text-gray-400 hover:text-primary md:text-3xl" href="Civil-law.html">Civil law</a>
+                        <a class="font-display text-2xl uppercase text-gray-400 hover:text-primary md:text-3xl" href="Family-Law.html">Family Law</a>
+                        <a class="font-display text-2xl uppercase text-gray-400 hover:text-primary md:text-3xl" href="Property-Law.html">Property Law</a>
+                          <a class="font-display text-2xl uppercase text-gray-400 hover:text-primary md:text-3xl" href="Corporate-Law.html">Corporate Law </a>
+                        <a class="font-display text-2xl uppercase text-gray-400 hover:text-primary md:text-3xl" href="Constitutional-Law.html">Constitutional Law</a>
+                      
+                               <a class="font-display text-2xl uppercase text-gray-400 hover:text-primary md:text-3xl" href="Tax-Law.html">Tax Law</a>
+                      
+                   
+                          
+                    </div>
+                </div>
+
+              
+            
+                <!-- Contact -->
+                <div class="flex flex-col">
+                    <a class="font-display text-6xl uppercase transition-colors hover:text-primary md:text-8xl" href="contant-us.html">Contact</a>
+                </div>
+
+            </nav>
+        </div>
+
+    </main>
+
+    <!-- JavaScript for Open/Close & Dropdown Toggle -->
+
+
+
+
+    <style>
+   
+        /* --- SECTION 1: HERO SECTION --- */
+        .hero-section {
+            position: relative;
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+            color: #ffffff;
+            padding: 100px 50px;
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .hero-section h1 {
+            font-size: 42px;
+            font-weight: normal;
+            margin-bottom: 10px;
+            font-family: 'Georgia', serif;
+        }
+
+        .breadcrumb {
+            font-size: 14px;
+            color: #dddddd;
+            font-family: sans-serif;
+            letter-spacing: 0.5px;
+        }
+
+        /* --- SECTION 2: PRACTICE AREAS & CONTENT --- */
+        .main-container {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 40px;
+            align-items: start;
+        }
+
+        .content-area img {
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+            margin-bottom: 30px;
+        }
+
+        .content-area p {
+            font-size: 15px;
+            color: #ffffff;
+            margin-bottom: 20px;
+            font-family: sans-serif;
+            line-height: 1.8;
+        }
+
+       
+        /* --- SECTION 3: OUR PROCESS --- */
+        .process-section {
+            max-width: 1200px;
+            margin: 80px auto;
+            padding: 0 20px;
+        }
+
+        .process-section > h2 {
+       
+            margin-bottom: 15px;
+            color: #ffffff;
+            font-size: var(--text-7xl);
+        line-height: var(--tw-leading, var(--text-7xl--line-height));
+        }
+
+        .process-section > p {
+            font-family: sans-serif;
+            font-size: 15px;
+            color: #ffffff;
+            margin-bottom: 40px;
+            max-width: 900px;
+            line-height: 1.8;
+        }
+
+        .process-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .process-steps {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .step-item {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        .check-icon {
+            background-color: #DBB144;
+            color: white;
+            min-width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            margin-top: 3px;
+        }
+
+        .step-text h4 {
+            font-size: 18px;
+            margin-bottom: 8px;
+            color: #ffffff;
+        }
+
+        .step-text p {
+            font-family: sans-serif;
+            font-size: 14px;
+            color: #fdfdfd;
+            line-height: 1.6;
+        }
+
+        .process-image img {
+            width: 100%;
+            border-radius: 4px;
+        }
+
+        /* --- SECTION 4: 3 CARDS FEATURE SECTION --- */
+        .features-section {
+            max-width: 1200px;
+            margin: 80px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .feature-card {
+            border: 1px solid #DBB144;
+            padding: 40px 30px;
+            text-align: center;
+            border-radius: 20PX;
+          
+            transition: box-shadow 0.3s ease;
+        }
+
+        .feature-card:hover {
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .feature-icon {
+            font-size: 36px;
+            margin-bottom: 25px;
+        }
+
+        .feature-card h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: #ffffff;
+        }
+
+        .feature-card p {
+            font-family: sans-serif;
+            font-size: 14px;
+            color: #ffffff;
+            line-height: 1.7;
+        }
+
+        /* Responsive design for mobile */
+        @keyframes placeholder {
+            from { opacity: 1; } to { opacity: 1; }
+        }
+        @media(max-width: 768px) {
+            .main-container, .process-grid, .features-section {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- SECTION 1: Insurance Law Header Banner -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1>Civil law</h1>
+           
+        </div>
+    </section>
+
+    <!-- SECTION 2: Main Content with Practice Areas Sidebar -->
+    <div class="main-container">
+         <div class="content-area">
+            <img 
+    data-aos="fade-right"
+    data-aos-duration="2000"
+    src="assets/photo-1521791136064-7986c2920216.avif"
+    alt="Lawyers working">
+
+
+               <h2 class="font-display uppercase leading-[0.95] text-5xl md:text-7xl"
+                        data-tsd-source="/src/routes/index.tsx:56:10">WHEN DISPUTES ARISE, <span class="text-primary"
+                            data-tsd-source="/src/routes/index.tsx:264:27">YOUR RIGHTS NEED A STRONG DEFENSE
+</span></h2>
+            <p>Civil disputes can disrupt your personal affairs, business relationships, and financial interests. Advocate Wajahat Ali provides civil litigation and dispute resolution services in Karachi, assisting individuals and businesses with civil suits, contractual disagreements, recovery claims, and related court proceedings.</p>
+            <p>Resolving a civil matter requires careful examination of documents, an understanding of legal obligations, and a practical approach to the remedies available under Pakistani law. With experience before the District Courts and High Court, Advocate Wajahat Ali assists clients in preparing claims, responding to proceedings, and presenting their position before the appropriate judicial forums.</p>
+
+
+        </div>
+
+        <div class="sidebar">
+    <ul class="practice-list">
+     <li><a href="Criminal-Law.html">Criminal Law</a></li>
+                   <li><a href="Civil-law.html">Civil law</a></li>
+                   <li><a href="Family-Law.html">Family Law</a></li>
+  <li><a href="Property-Law.html">Property Law</a></li>
+   <li><a href="Corporate-Law.html">Corporate Law</a></li>
+   <li><a href="Constitutional-Law.html">Constitutional Law</a></li>
+                <li><a href="Tax-Law.html">Tax Law</a></li>
+    </ul>
+
+  
+</div>
+    </div>
+
+      <style>
+        .practice-list li {
+    position: relative;
+    background-color: #000; /* Agar black background box chahiye */
+    margin-bottom: 10px; /* Boxes ke beech gap */
+    list-style: none;
+}
+
+.practice-list li a {
+    display: block;
+    padding: 12px 15px 12px 20px; /* Left padding thodi zyada rakhi hai taake line overlap na ho */
+    color: #fff;
+    text-decoration: none;
+    border-left: 4px solid #d4af37; /* Yahan aap apni pasand ka color (jaise gold/white) laga sakte hain */
+    transition: all 0.3s ease;
+}
+
+/* Optional: Hover effect ke liye agar color change karna ho */
+.practice-list li a:hover {
+    background-color: #111;
+}
+    </style>
+
+
+        <section class="features-section">
+        <div class="">
+      
+            <h3>Civil Suits & Court Proceedings</h3>
+            <p>Representation in civil litigation, including the filing and defense of suits, examination of evidence, and preparation for hearings under Pakistan's Code of Civil Procedure, 1908.</p>
+        </div>
+        <div class="">
+          
+            <h3>Contractual Disputes & Recovery Claims</h3>
+            <p>Assistance with breach of contract matters, outstanding payment disputes, financial recovery claims, and the enforcement of contractual obligations through available legal remedies.
+ 
+</p>
+        </div>
+     
+    </section>
+
+
+        <div class="overflow-hidden border-y border-border py-6" data-tsd-source="/src/routes/index.tsx:114:7">
+            <div class="flex w-max animate-marquee gap-16" data-tsd-source="/src/routes/index.tsx:115:9"><span
+                    class="text-2xl font-bold text-muted-foreground" data-tsd-source="/src/routes/index.tsx:116:67">High Court Advocacy</span><span class="text-2xl font-bold text-muted-foreground"
+                    data-tsd-source="/src/routes/index.tsx:116:67">Legal Advisory</span><span
+                    class="text-2xl font-bold text-muted-foreground"
+                    data-tsd-source="/src/routes/index.tsx:116:67">Criminal Defense</span><span
+                    class="text-2xl font-bold text-muted-foreground"
+                    data-tsd-source="/src/routes/index.tsx:116:67">Civil Litigation</span><span
+                    class="text-2xl font-bold text-muted-foreground"
+                    data-tsd-source="/src/routes/index.tsx:116:67">Corporate Legal Counsel </span><span
+                    class="text-2xl font-bold text-muted-foreground"
+                    data-tsd-source="/src/routes/index.tsx:116:67">Constitutional Rights</span><span
+                    class="text-2xl font-bold text-muted-foreground" data-tsd-source="/src/routes/index.tsx:116:67">Strategic Legal Representation</span><span class="text-2xl font-bold text-muted-foreground"
+                     data-tsd-source="/src/routes/index.tsx:116:67">Legal Advisory</span><span
+                    class="text-2xl font-bold text-muted-foreground"
+                    data-tsd-source="/src/routes/index.tsx:116:67">Criminal Defense</span><span
+                    class="text-2xl font-bold text-muted-foreground"
+                    data-tsd-source="/src/routes/index.tsx:116:67">Civil Litigation</span><span
+                    class="text-2xl font-bold text-muted-foreground"
+                    data-tsd-source="/src/routes/index.tsx:116:67">Corporate Legal Counsel </span><span
+                    class="text-2xl font-bold text-muted-foreground"
+                    data-tsd-source="/src/routes/index.tsx:116:67">Constitutional Rights</span><span
+                    class="text-2xl font-bold text-muted-foreground" data-tsd-source="/src/routes/index.tsx:116:67">High Court Advocacy</span><span class="text-2xl font-bold text-muted-foreground"
+                      data-tsd-source="/src/routes/index.tsx:116:67">Legal Advisory</span><span
+                    class="text-2xl font-bold text-muted-foreground"
+                    data-tsd-source="/src/routes/index.tsx:116:67">Criminal Defense</span><span
+                    class="text-2xl font-bold text-muted-foreground"
+                    data-tsd-source="/src/routes/index.tsx:116:67">Civil Litigation</span><span
+                    class="text-2xl font-bold text-muted-foreground"
+                    data-tsd-source="/src/routes/index.tsx:116:67">Corporate Legal Counsel </span><span
+                    class="text-2xl font-bold text-muted-foreground"
+                    data-tsd-source="/src/routes/index.tsx:116:67">Constitutional Rights</span><span
+                    class="text-2xl font-bold text-muted-foreground" data-tsd-source="/src/routes/index.tsx:116:67">Strategic Legal Representation</span><span class="text-2xl font-bold text-muted-foreground"
+                      data-tsd-source="/src/routes/index.tsx:116:67">Legal Advisory</span><span
+                    class="text-2xl font-bold text-muted-foreground"
+                    data-tsd-source="/src/routes/index.tsx:116:67">Criminal Defense</span><span
+                    class="text-2xl font-bold text-muted-foreground"
+                    data-tsd-source="/src/routes/index.tsx:116:67">Civil Litigation</span><span
+                    class="text-2xl font-bold text-muted-foreground"
+                    data-tsd-source="/src/routes/index.tsx:116:67">Corporate Legal Counsel </span><span
+                    class="text-2xl font-bold text-muted-foreground"
+                    data-tsd-source="/src/routes/index.tsx:116:67">Constitutional Rights</span></div>
+        </div>
+
+    <!-- SECTION 3: Our Process -->
+    <section class="process-section">
+        <h2 class="font-display uppercase leading-[0.95] text-5xl md:text-7xl"
+                        data-tsd-source="/src/routes/index.tsx:56:10">A WELL-PREPARED CASE BEGINS <span class="text-primary"
+                            data-tsd-source="/src/routes/index.tsx:264:27">LONG BEFORE THE HEARING</span></h2>
+        <p>Civil proceedings depend on the strength of the supporting documents, the legal grounds of the claim, and the accuracy of court submissions. Advocate Wajahat Ali examines each dispute to determine the appropriate course of action, prepare the necessary documentation, and represent the client's interests throughout the proceedings.</p>
+        
+        <div class="process-grid">
+            <div class="process-steps">
+                <div class="step-item">
+                    <div class="check-icon">✓</div>
+                    <div class="step-text">
+                        <h4> Reviewing the Dispute</h4>
+                        <p>Understanding the circumstances, examining contracts and supporting records, and identifying the legal rights, obligations, and issues involved in the dispute.</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="check-icon">✓</div>
+                    <div class="step-text">
+                        <h4>  Assessing Available Remedies</h4>
+                        <p>Evaluating the merits of the claim or defense, identifying the appropriate court, and considering possible remedies or settlement options under Pakistani civil law.</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="check-icon">✓</div>
+                    <div class="step-text">
+                        <h4> Preparing Notices & Pleadings</h4>
+                        <p>Drafting legal notices, plaints, written statements, petitions, and supporting applications in accordance with the nature of the dispute and relevant procedural requirements.</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="check-icon">✓</div>
+                    <div class="step-text">
+                        <h4>Litigation & Court Representation</h4>
+                        <p>Filing or defending civil suits, presenting arguments, examining evidence, and representing clients during hearings and subsequent proceedings before the appropriate courts.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="process-image">
+                <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=80" alt="Process Analysis">
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: Three Feature Cards -->
+    <section class="features-section">
+        <div class="feature-card">
+            <div class="feature-icon">📜</div>
+            <h3>Civil Litigation Consultation</h3>
+            <p>Receive guidance on civil claims, procedural requirements, and available remedies after a review of the facts and supporting documents.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">⚖️</div>
+            <h3>Contracts & Financial Recovery</h3>
+            <p>Seek assistance with unpaid dues, contractual disagreements, recovery suits, and disputes arising from business or personal financial obligations.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">📖</div>
+            <h3>Documentation & Court Proceedings
+</h3>
+            <p>Obtain assistance with legal notices, pleadings, petitions, and representation throughout the relevant stages of civil litigation.</p>
+        </div>
+    </section>
+
+      <section class="px-6 py-28 md:px-24" data-tsd-source="/src/routes/index.tsx:262:7" id="blogs">
+            <div class="flex flex-wrap items-end justify-between gap-6" data-tsd-source="/src/routes/index.tsx:263:9">
+                <div data-tsd-source="/src/routes/index.tsx:264:11">
+                    <h2 class="font-display uppercase leading-[0.95] text-5xl md:text-7xl"
+                        data-tsd-source="/src/routes/index.tsx:56:10">Latest <span class="text-primary"
+                            data-tsd-source="/src/routes/index.tsx:264:27">Insights</span></h2>
+                    <p class="mt-4 max-w-lg text-muted-foreground" data-tsd-source="/src/routes/index.tsx:264:78">
+                        Practical legal insights, expert advice, and resources to help you navigate life's legal
+                        challenges.</p>
+                </div>
+            </div>
+            <div class="mt-14 grid gap-8 md:grid-cols-3" data-tsd-source="/src/routes/index.tsx:267:9">
+                <article class="group" data-tsd-source="/src/routes/index.tsx:269:13"><img alt=""
+                        class="aspect-[4/3] w-full rounded-lg object-cover"
+                        data-tsd-source="/src/routes/index.tsx:270:15" loading="lazy"
+                        src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&amp;w=1000&amp;auto=format&amp;fit=crop" />
+                    <p class="mt-4 text-sm text-muted-foreground" data-tsd-source="/src/routes/index.tsx:271:15">Sep 18,
+                        2026</p>
+                    <h3 class="mt-2 font-display text-2xl uppercase group-hover:text-primary"
+                        data-tsd-source="/src/routes/index.tsx:272:15">What to Do When You're Served with a Lawsuit</h3>
+                    <span class="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary"
+                        data-tsd-source="/src/routes/index.tsx:273:15">Read More <svg aria-hidden="true"
+                            class="lucide lucide-arrow-up-right h-4 w-4" data-tsd-source="/src/routes/index.tsx:273:114"
+                            fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                            stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M7 7h10v10"></path>
+                            <path d="M7 17 17 7"></path>
+                        </svg></span>
+                </article>
+                <article class="group" data-tsd-source="/src/routes/index.tsx:269:13"><img alt=""
+                        class="aspect-[4/3] w-full rounded-lg object-cover"
+                        data-tsd-source="/src/routes/index.tsx:270:15" loading="lazy"
+                        src="https://images.unsplash.com/photo-1450133064473-71024230f91b?q=80&amp;w=1000&amp;auto=format&amp;fit=crop" />
+                    <p class="mt-4 text-sm text-muted-foreground" data-tsd-source="/src/routes/index.tsx:271:15">Sep 12,
+                        2026</p>
+                    <h3 class="mt-2 font-display text-2xl uppercase group-hover:text-primary"
+                        data-tsd-source="/src/routes/index.tsx:272:15">5 Legal Steps Every Small Business Should Take
+                    </h3><span class="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary"
+                        data-tsd-source="/src/routes/index.tsx:273:15">Read More <svg aria-hidden="true"
+                            class="lucide lucide-arrow-up-right h-4 w-4" data-tsd-source="/src/routes/index.tsx:273:114"
+                            fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                            stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M7 7h10v10"></path>
+                            <path d="M7 17 17 7"></path>
+                        </svg></span>
+                </article>
+                <article class="group" data-tsd-source="/src/routes/index.tsx:269:13"><img alt=""
+                        class="aspect-[4/3] w-full rounded-lg object-cover"
+                        data-tsd-source="/src/routes/index.tsx:270:15" loading="lazy"
+                        src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?q=80&amp;w=1000&amp;auto=format&amp;fit=crop" />
+                    <p class="mt-4 text-sm text-muted-foreground" data-tsd-source="/src/routes/index.tsx:271:15">Sep 9,
+                        2026</p>
+                    <h3 class="mt-2 font-display text-2xl uppercase group-hover:text-primary"
+                        data-tsd-source="/src/routes/index.tsx:272:15">Understanding Your Rights during a Criminal
+                        Investigation</h3><span
+                        class="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary"
+                        data-tsd-source="/src/routes/index.tsx:273:15">Read More <svg aria-hidden="true"
+                            class="lucide lucide-arrow-up-right h-4 w-4" data-tsd-source="/src/routes/index.tsx:273:114"
+                            fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                            stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M7 7h10v10"></path>
+                            <path d="M7 17 17 7"></path>
+                        </svg></span>
+                </article>
+            </div>
+        </section>
+
+
+
+        <section class="grid gap-12 border-t border-border px-6 py-28 md:grid-cols-2 md:px-24"
+            data-tsd-source="/src/routes/index.tsx:280:7" id="contact">
+            <div data-tsd-source="/src/routes/index.tsx:281:9"><img alt="Wajahat Ali in his office"
+                    class="aspect-[4/3] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:282:11"
+                    loading="lazy" src="assets/Gemini_Generated_Image_q0xbypq0xbypq0xb.jpg" />
+                <div class="mt-6 grid gap-4 sm:grid-cols-2" data-tsd-source="/src/routes/index.tsx:283:11"><a
+                        class="flex items-center gap-3 rounded-lg border border-border p-4 hover:border-primary"
+                        data-tsd-source="/src/routes/index.tsx:284:13" href="tel:+12129405500"><svg aria-hidden="true"
+                            class="lucide lucide-phone text-primary" data-tsd-source="/src/routes/index.tsx:284:133"
+                            fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                            stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M13.832 16.568a1echo "# lawyer-website" >> README.md 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384">
+                            </path>
+                        </svg><span data-tsd-source="/src/routes/index.tsx:284:167"><span
+                                class="block text-xs text-muted-foreground"
+                                data-tsd-source="/src/routes/index.tsx:284:173">Call me</span>+1 (212)
+                            940-5500</span></a><a
+                        class="flex items-center gap-3 rounded-lg border border-border p-4 hover:border-primary"
+                        data-tsd-source="/src/routes/index.tsx:285:13" href="mailto:xyz@gmail.com"><svg
+                            aria-hidden="true" class="lucide lucide-mail text-primary"
+                            data-tsd-source="/src/routes/index.tsx:285:142" fill="none" height="24"
+                            stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+                            <rect height="16" rx="2" width="20" x="2" y="4"></rect>
+                        </svg><span data-tsd-source="/src/routes/index.tsx:285:175"><span
+                                class="block text-xs text-muted-foreground"
+                                data-tsd-source="/src/routes/index.tsx:285:181">Email
+                                me</span>xyz@gmail.com</span></a></div>
+                <p class="mt-4 text-sm text-muted-foreground" data-tsd-source="/src/routes/index.tsx:287:11">Response
+                    guaranteed within 1 business day</p>
+            </div>
+            <form class="space-y-5" id="consultation-form" data-tsd-source="/src/routes/index.tsx:289:9">
+                <h2 class="font-display uppercase leading-[0.95] text-5xl md:text-7xl"
+                    data-tsd-source="/src/routes/index.tsx:56:10">Book a <span class="text-primary"
+                        data-tsd-source="/src/routes/index.tsx:290:22">Consultation</span></h2>
+                <p class="text-muted-foreground" data-tsd-source="/src/routes/index.tsx:291:11">Share your details and
+                    get expert legal guidance tailored to your situation.</p><label class="block"
+                    data-tsd-source="/src/routes/index.tsx:293:13"><span class="text-sm"
+                        data-tsd-source="/src/routes/index.tsx:293:56">Full name*</span><input
+                        class="mt-1 w-full rounded-md border border-input bg-transparent px-4 py-3 outline-none focus:border-primary"
+                        data-tsd-source="/src/routes/index.tsx:293:92" required="" type="text" /></label><label
+                    class="block" data-tsd-source="/src/routes/index.tsx:293:13"><span class="text-sm"
+                        data-tsd-source="/src/routes/index.tsx:293:56">Email address*</span><input
+                        class="mt-1 w-full rounded-md border border-input bg-transparent px-4 py-3 outline-none focus:border-primary"
+                        data-tsd-source="/src/routes/index.tsx:293:92" required="" type="email" /></label><label
+                    class="block" data-tsd-source="/src/routes/index.tsx:293:13"><span class="text-sm"
+                        data-tsd-source="/src/routes/index.tsx:293:56">Phone number</span><input
+                        class="mt-1 w-full rounded-md border border-input bg-transparent px-4 py-3 outline-none focus:border-primary"
+                        data-tsd-source="/src/routes/index.tsx:293:92" type="tel" /></label><label class="block"
+                    data-tsd-source="/src/routes/index.tsx:295:11"><span class="text-sm"
+                        data-tsd-source="/src/routes/index.tsx:295:36">Service needed*</span><select
+                        class="mt-1 w-full rounded-md border border-input bg-background px-4 py-3 outline-none focus:border-primary"
+                        data-tsd-source="/src/routes/index.tsx:296:13" required="">
+                        <option data-tsd-source="/src/routes/index.tsx:297:15" value="">Select a Service</option>
+                        <option data-tsd-source="/src/routes/index.tsx:297:78">Business Law</option>
+                        <option data-tsd-source="/src/routes/index.tsx:297:78">Family Law</option>
+                        <option data-tsd-source="/src/routes/index.tsx:297:78">Criminal Defense</option>
+                        <option data-tsd-source="/src/routes/index.tsx:297:78">Civil Litigation</option>
+                        <option data-tsd-source="/src/routes/index.tsx:297:78">Real Estate Law</option>
+                    </select></label><label class="block" data-tsd-source="/src/routes/index.tsx:300:11"><span
+                        class="text-sm" data-tsd-source="/src/routes/index.tsx:300:36">Message</span><textarea
+                        class="mt-1 w-full rounded-md border border-input bg-transparent px-4 py-3 outline-none focus:border-primary"
+                        data-tsd-source="/src/routes/index.tsx:300:76" rows="4"></textarea></label><button
+                    class="w-full rounded-full bg-primary py-4 font-semibold uppercase tracking-widest text-primary-foreground hover:opacity-90"
+                    data-tsd-source="/src/routes/index.tsx:301:11">Send message</button>
+            </form>
+        </section>
+        <footer class="border-t border-border px-6 py-10 md:px-24" data-tsd-source="/src/routes/index.tsx:305:7">
+            <p class="font-display text-[15vw] uppercase leading-none text-primary"
+                data-tsd-source="/src/routes/index.tsx:306:9">Adv.Wajahat Ali</p>
+            <p class="mt-6 text-sm text-muted-foreground" data-tsd-source="/src/routes/index.tsx:307:9">© 2026 Adv.Wajahat Ali, Attorney at Law. All rights reserved.</p>
+        </footer>
+
+            <script>
+        const menuOverlay = document.getElementById('menu');
+        const openBtn = document.getElementById('open-menu');
+        const closeBtn = document.getElementById('close-menu');
+
+        // Open menu overlay
+        openBtn.addEventListener('click', () => {
+            menuOverlay.classList.remove('hidden');
+        });
+
+        // Close menu overlay
+        closeBtn.addEventListener('click', () => {
+            menuOverlay.classList.add('hidden');
+        });
+
+        // Services dropdown toggle logic
+        document.querySelectorAll('a[data-has-sub="true"]').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const parent = e.target.closest('.menu-item');
+                const submenu = parent.querySelector('.submenu');
+                const arrow = parent.querySelector('.arrow');
+                
+                if (submenu) {
+                    submenu.classList.toggle('hidden');
+                    submenu.classList.toggle('flex');
+                    if (arrow) {
+                        arrow.classList.toggle('rotate-180');
+                    }
+                }
+            });
+        });
+    </script>
+
+
+
+
+
+
+
+    </main>
+
+
+
+
+<a id="whatsapp-link" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+    <i class="fab fa-whatsapp"></i>
+</a>
+<style>
+    .whatsapp-float {
+        position: fixed;
+        width: 60px;
+        height: 60px;
+        bottom: 20px;
+        left: 20px;
+        background-color: #25D366;
+        color: #fff;
+        border-radius: 50%;
+        text-align: center;
+        font-size: 30px;
+        box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+        z-index: 100;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: transform 0.3s, background-color 0.3s;
+    }
+
+    .whatsapp-float:hover {
+        transform: scale(1.1);
+        background-color: #20B857;
+        color: #fff;
+    }
+
+    .whatsapp-float i {
+        line-height: 1;
+    }
+</style>
+<script>
+  var phone = "+923443990032"; // without '+' for wa.me format
+  var message = "Thank you for reaching out to Adv.Wajahat Ali  !";
+  var encodedMsg = encodeURIComponent(message);
+  var whatsappLink = document.getElementById("whatsapp-link");
+
+  // Universal WhatsApp API link
+  whatsappLink.href = "https://wa.me/" + phone + "?text=" + encodedMsg;
+</script>
+
+<button id="backToTop" title="Back to Top">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<style>
+    #backToTop {
+    position: fixed;
+    bottom: 30px;
+    right: 40px;
+    width: 50px;
+    height: 50px;
+    background-color: #C6A15B;
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    box-shadow: 0 5px 20px rgba(224, 164, 53, 0.35);
+    transition: all 0.3s ease;
+}
+
+#backToTop:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(224, 164, 53, 0.5);
+}
+</style>
+<script>
+const backToTop = document.getElementById("backToTop");
+
+window.addEventListener("scroll", function () {
+    if (window.scrollY > 300) {
+        backToTop.style.display = "flex";
+    } else {
+        backToTop.style.display = "none";
+    }
+});
+
+backToTop.addEventListener("click", function () {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+</script>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+    AOS.init({
+        duration: 1200,
+        once: true
+    });
+</script>
+
+
+
+
+
+</body>
+
+</html>
