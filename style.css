@@ -1435,7 +1435,7 @@
 
   .border-t {
     border-top-style: var(--tw-border-style);
-    border-top-width: 1px;
+    /* border-top-width: 1px; */
   }
 
   .border-r {
@@ -5166,4 +5166,12 @@ section[id] {
     line-height: 1.9;
     color: #ffffff;
     margin: 25px auto 60px;
+}
+
+
+@media (max-width: 767px) {
+    .hero-name {
+        position: relative;
+        top: -95px;
+    }
 }

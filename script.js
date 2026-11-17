@@ -65,7 +65,7 @@ const servicePanels = [
       <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83"> Recovery Claims</span>
       <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83"> Court Proceedings</span>
     </div>
-    <a href="#contact" class="mt-6 inline-flex items-center gap-2 rounded-full bg-cream-foreground px-5 py-3 text-sm font-semibold text-cream" data-tsd-source="/src/routes/index.tsx:164:21">
+    <a href="Civil-law.html" class="mt-6 inline-flex items-center gap-2 rounded-full bg-cream-foreground px-5 py-3 text-sm font-semibold text-cream" data-tsd-source="/src/routes/index.tsx:164:21">
       See Details 
       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right h-4 w-4" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:164:176">
         <path d="M7 7h10v10"></path>
@@ -106,7 +106,7 @@ const servicePanels = [
       <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Child Custody</span>
       <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83"> Family Disputes</span>
     </div>
-    <a href="#contact" class="mt-6 inline-flex items-center gap-2 rounded-full bg-cream-foreground px-5 py-3 text-sm font-semibold text-cream" data-tsd-source="/src/routes/index.tsx:164:21">
+    <a href="Family-Law.html" class="mt-6 inline-flex items-center gap-2 rounded-full bg-cream-foreground px-5 py-3 text-sm font-semibold text-cream" data-tsd-source="/src/routes/index.tsx:164:21">
       See Details 
       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right h-4 w-4" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:164:176">
         <path d="M7 7h10v10"></path>
@@ -148,7 +148,7 @@ const servicePanels = [
       <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83"> Land Matters</span>
       <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Property Litigation</span>
     </div>
-    <a href="#contact" class="mt-6 inline-flex items-center gap-2 rounded-full bg-cream-foreground px-5 py-3 text-sm font-semibold text-cream" data-tsd-source="/src/routes/index.tsx:164:21">
+    <a href="Property-Law.html" class="mt-6 inline-flex items-center gap-2 rounded-full bg-cream-foreground px-5 py-3 text-sm font-semibold text-cream" data-tsd-source="/src/routes/index.tsx:164:21">
       See Details 
       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right h-4 w-4" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:164:176">
         <path d="M7 7h10v10"></path>
@@ -189,7 +189,7 @@ const servicePanels = [
       <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Corporate Advisory</span>
        <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Commercial Disputes</span>
     </div>
-    <a href="#contact" class="mt-6 inline-flex items-center gap-2 rounded-full bg-cream-foreground px-5 py-3 text-sm font-semibold text-cream" data-tsd-source="/src/routes/index.tsx:164:21">
+    <a href="Corporate-Law.html" class="mt-6 inline-flex items-center gap-2 rounded-full bg-cream-foreground px-5 py-3 text-sm font-semibold text-cream" data-tsd-source="/src/routes/index.tsx:164:21">
       See Details 
       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right h-4 w-4" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:164:176">
         <path d="M7 7h10v10"></path>
@@ -230,7 +230,7 @@ const servicePanels = [
       <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">Judicial Review</span>
       <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">High Court</span>
     </div>
-    <a href="#contact" class="mt-6 inline-flex items-center gap-2 rounded-full bg-cream-foreground px-5 py-3 text-sm font-semibold text-cream" data-tsd-source="/src/routes/index.tsx:164:21">
+    <a href="Constitutional-Law.html" class="mt-6 inline-flex items-center gap-2 rounded-full bg-cream-foreground px-5 py-3 text-sm font-semibold text-cream" data-tsd-source="/src/routes/index.tsx:164:21">
       See Details 
       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right h-4 w-4" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:164:176">
         <path d="M7 7h10v10"></path>
@@ -272,7 +272,7 @@ const servicePanels = [
       <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83">NTN Registration</span>
       <span class="rounded-full border border-cream-foreground/30 px-3 py-1 text-sm" data-tsd-source="/src/routes/index.tsx:163:83"> Sales Tax</span>
     </div>
-    <a href="#contact" class="mt-6 inline-flex items-center gap-2 rounded-full bg-cream-foreground px-5 py-3 text-sm font-semibold text-cream" data-tsd-source="/src/routes/index.tsx:164:21">
+    <a href="Tax-Law.html" class="mt-6 inline-flex items-center gap-2 rounded-full bg-cream-foreground px-5 py-3 text-sm font-semibold text-cream" data-tsd-source="/src/routes/index.tsx:164:21">
       See Details 
       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right h-4 w-4" aria-hidden="true" data-tsd-source="/src/routes/index.tsx:164:176">
         <path d="M7 7h10v10"></path>
