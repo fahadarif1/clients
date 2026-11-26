@@ -31,8 +31,8 @@ const servicePanels = [
     </a>
   </div>
   <div class="grid grid-cols-2 gap-4" data-tsd-source="/src/routes/index.tsx:166:19">
-    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&amp;w=1000&amp;auto=format&amp;fit=crop" alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95">
-    <img src="https://images.unsplash.com/photo-1450133064473-71024230f91b?q=80&amp;w=1000&amp;auto=format&amp;fit=crop" alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95">
+    <img src="assets/Home/Sec 3/Criminal law/sec3_criminal_law_img_1.webp" alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95">
+    <img src="assets/Home/Sec 3/Criminal law/sec3_criminal_law_img_2.webp" alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95">
   </div>
   `,
   `
@@ -74,8 +74,8 @@ const servicePanels = [
     </a>
   </div>
   <div class="grid grid-cols-2 gap-4" data-tsd-source="/src/routes/index.tsx:166:19">
-    <img alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95" src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&amp;w=1000&amp;auto=format&amp;fit=crop">
-    <img alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95" src="https://images.unsplash.com/photo-1450133064473-71024230f91b?q=80&amp;w=1000&amp;auto=format&amp;fit=crop">
+    <img alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95" src="assets/Home/Sec 3/Civil law/sec3_civil_law_img_1.webp">
+    <img alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95" src="assets/Home/Sec 3/Civil law/sec3_civil_law_img_2.webp">
   </div>
   `,
   `
@@ -115,8 +115,8 @@ const servicePanels = [
     </a>
   </div>
   <div class="grid grid-cols-2 gap-4" data-tsd-source="/src/routes/index.tsx:166:19">
-    <img alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95" src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&amp;w=1000&amp;auto=format&amp;fit=crop">
-    <img alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95" src="https://images.unsplash.com/photo-1450133064473-71024230f91b?q=80&amp;w=1000&amp;auto=format&amp;fit=crop">
+    <img alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95" src="assets/Home/Sec 3/Family law/sec3_family_law_img_1.webp">
+    <img alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95" src="assets/Home/Sec 3/Family law/sec3_family_law_img_2.webp">
   </div>
   `,
   `
@@ -157,8 +157,8 @@ const servicePanels = [
     </a>
   </div>
   <div class="grid grid-cols-2 gap-4" data-tsd-source="/src/routes/index.tsx:166:19">
-    <img alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95" src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&amp;w=1000&amp;auto=format&amp;fit=crop">
-    <img alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95" src="https://images.unsplash.com/photo-1450133064473-71024230f91b?q=80&amp;w=1000&amp;auto=format&amp;fit=crop">
+    <img alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95" src="assets/Home/Sec 3/Property Law/sec3_property_law_img_1.webp">
+    <img alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95" src="assets/Home/Sec 3/Property Law/sec3_property_law_img_2.webp">
   </div>
   `,
   `
@@ -198,8 +198,8 @@ const servicePanels = [
     </a>
   </div>
   <div class="grid grid-cols-2 gap-4" data-tsd-source="/src/routes/index.tsx:166:19">
-    <img alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95" src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&amp;w=1000&amp;auto=format&amp;fit=crop">
-    <img alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95" src="https://images.unsplash.com/photo-1450133064473-71024230f91b?q=80&amp;w=1000&amp;auto=format&amp;fit=crop">
+    <img alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95" src="assets/Home/Sec 3/Coporate law/sec3_copoarate_law_img_1.webp">
+    <img alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95" src="assets/Home/Sec 3/Coporate law/sec3_copoarate_law_img_2.webp">
   </div>
   `,
   `
@@ -239,8 +239,8 @@ const servicePanels = [
     </a>
   </div>
   <div class="grid grid-cols-2 gap-4" data-tsd-source="/src/routes/index.tsx:166:19">
-    <img alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95" src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&amp;w=1000&amp;auto=format&amp;fit=crop">
-    <img alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95" src="https://images.unsplash.com/photo-1450133064473-71024230f91b?q=80&amp;w=1000&amp;auto=format&amp;fit=crop">
+    <img alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95" src="assets/Home/Sec 3/Constitutional law/sec3_constitional_law_img_1.webp">
+    <img alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95" src="assets/Home/Sec 3/Constitutional law/sec3_constitional_law_img_2.webp">
   </div>
   `,
   `
@@ -281,8 +281,8 @@ const servicePanels = [
     </a>
   </div>
   <div class="grid grid-cols-2 gap-4" data-tsd-source="/src/routes/index.tsx:166:19">
-    <img alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95" src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&amp;w=1000&amp;auto=format&amp;fit=crop">
-    <img alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95" src="https://images.unsplash.com/photo-1450133064473-71024230f91b?q=80&amp;w=1000&amp;auto=format&amp;fit=crop">
+    <img alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95" src="assets/Home/Sec 3/Tax Law/sec3_tax_law_img_1.webp">
+    <img alt="" loading="lazy" class="aspect-[4/5] w-full rounded-lg object-cover" data-tsd-source="/src/routes/index.tsx:167:95" src="assets/Home/Sec 3/Tax Law/sec3_tax_law_img_2.webp">
   </div>
   `
 ];
