@@ -31,30 +31,20 @@
     <main class="bg-background text-foreground overflow-x-hidden" data-tsd-source="/src/routes/index.tsx:67:5">
         
         <!-- Header -->
-  <header class="absolute inset-x-0 top-0 z-50 flex items-center justify-between px-6 py-5 md:px-24">
-
-    <a aria-label="Home" href="#top">
-        <img src="assets/logo-02.png"
-             alt="Advocate Wajahat Ali"
-             width="180"
-             height="60"
-             class="w-[180px] h-[60px] object-contain">
+<header class="site-header">
+    <a aria-label="Home" href="#top" class="site-logo">
+        <img src="assets/logo-02.png" alt="Advocate Wajahat Ali">
     </a>
 
-    <button id="open-menu"
-        class="flex items-center gap-3 font-display text-2xl uppercase cursor-pointer">
+    <button id="open-menu" class="menu-btn">
         Menu
-
-        <svg aria-hidden="true" class="h-6 w-6" fill="none"
-            height="24" stroke="currentColor" stroke-linecap="round"
-            stroke-linejoin="round" stroke-width="2"
-            viewBox="0 0 24 24" width="24">
+        <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round"
+            stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24">
             <path d="M4 5h16"></path>
             <path d="M4 12h16"></path>
             <path d="M4 19h16"></path>
         </svg>
     </button>
-
 </header>
 
         <!-- Full-Screen Navigation Menu Overlay (Initially Hidden) -->
@@ -312,25 +302,42 @@
 
     <!-- SECTION 2: Main Content with Practice Areas Sidebar -->
     <div class="main-container">
-         <div class="content-area">
-            <img 
-    data-aos="fade-right"
-    data-aos-duration="2000"
-    src="assets\Civil Law\sec_2.webp"
-    alt="Lawyers working">
+    <div class="content-area">
+    <img 
+        data-aos="fade-right"
+        data-aos-duration="2000"
+        src="assets/Civil Law/sec_2.webp"
+        alt="Lawyers working">
 
+    <h2 class="font-display uppercase leading-[0.95] text-5xl md:text-7xl"
+        data-tsd-source="/src/routes/index.tsx:56:10">
+        WHEN DISPUTES ARISE, <span class="text-primary"
+        data-tsd-source="/src/routes/index.tsx:264:27">YOUR RIGHTS NEED A STRONG DEFENSE</span>
+    </h2>
 
-               <h2 class="font-display uppercase leading-[0.95] text-5xl md:text-7xl"
-                        data-tsd-source="/src/routes/index.tsx:56:10">WHEN DISPUTES ARISE, <span class="text-primary"
-                            data-tsd-source="/src/routes/index.tsx:264:27">YOUR RIGHTS NEED A STRONG DEFENSE
-</span></h2>
-            <p>Civil disputes can disrupt your personal affairs, business relationships, and financial interests. Advocate Wajahat Ali provides civil litigation and dispute resolution services in Karachi, assisting individuals and businesses with civil suits, contractual disagreements, recovery claims, and related court proceedings.</p>
-            <p>Resolving a civil matter requires careful examination of documents, an understanding of legal obligations, and a practical approach to the remedies available under Pakistani law. With experience before the District Courts and High Court, Advocate Wajahat Ali assists clients in preparing claims, responding to proceedings, and presenting their position before the appropriate judicial forums.</p>
+    <p>Civil disputes can disrupt your personal affairs, business relationships, and financial interests. Advocate Wajahat Ali provides civil litigation and dispute resolution services in Karachi, assisting individuals and businesses with civil suits, contractual disagreements, recovery claims, and related court proceedings.</p>
 
-            
+    <p>Resolving a civil matter requires careful examination of documents, an understanding of legal obligations, and a practical approach to the remedies available under Pakistani law. With experience before the District Courts and High Court, Advocate Wajahat Ali assists clients in preparing claims, responding to proceedings, and presenting their position before the appropriate judicial forums.</p>
 
-
+    <!-- Neeche wale 2 Columns (Screenshot ke mutabiq) -->
+    <div class="sub-features-grid">
+        <div class="feature-item">
+            <p>
+                <strong>Civil Suits & Court Proceedings</strong><br>
+               Representation in civil litigation, including the filing and defense of suits, examination of evidence, and preparation for hearings under Pakistan's Code of Civil Procedure, 1908.
+            </p>
         </div>
+
+        <div class="feature-item">
+            <p>
+                <strong>Contractual Disputes & Recovery Claims</strong><br>
+               Assistance with breach of contract matters, outstanding payment disputes, financial recovery claims, and the enforcement of contractual obligations through available legal remedies.
+            </p>
+        </div>
+    </div>
+</div>
+
+
 
         <div class="sidebar">
     <ul class="practice-list">
@@ -371,21 +378,7 @@
     </style>
 
 
-        <section class="features-section">
-        <div class="">
-      
-            <h3>Civil Suits & Court Proceedings</h3>
-            <p>Representation in civil litigation, including the filing and defense of suits, examination of evidence, and preparation for hearings under Pakistan's Code of Civil Procedure, 1908.</p>
-        </div>
-        <div class="">
-          
-            <h3>Contractual Disputes & Recovery Claims</h3>
-            <p>Assistance with breach of contract matters, outstanding payment disputes, financial recovery claims, and the enforcement of contractual obligations through available legal remedies.
- 
-</p>
-        </div>
-     
-    </section>
+   
 
 
         <div class="overflow-hidden border-y border-border py-6" data-tsd-source="/src/routes/index.tsx:114:7">
@@ -574,10 +567,9 @@
             </div>
             <form class="space-y-5" id="consultation-form" data-tsd-source="/src/routes/index.tsx:289:9">
                 <h2 class="font-display uppercase leading-[0.95] text-5xl md:text-7xl"
-                    data-tsd-source="/src/routes/index.tsx:56:10">Book a <span class="text-primary"
-                        data-tsd-source="/src/routes/index.tsx:290:22">Consultation</span></h2>
-                <p class="text-muted-foreground" data-tsd-source="/src/routes/index.tsx:291:11">Share your details and
-                    get expert legal guidance tailored to your situation.</p><label class="block"
+                    data-tsd-source="/src/routes/index.tsx:56:10">LET'S DISCUSS YOUR <span class="text-primary"
+                        data-tsd-source="/src/routes/index.tsx:290:22">LEGAL MATTER</span></h2>
+                <p class="text-muted-foreground" data-tsd-source="/src/routes/index.tsx:291:11">Every legal concern deserves a proper assessment. Share the details of your situation to arrange a consultation and understand the legal options available to you.</p><label class="block"
                     data-tsd-source="/src/routes/index.tsx:293:13"><span class="text-sm"
                         data-tsd-source="/src/routes/index.tsx:293:56">Full name*</span><input
                         class="mt-1 w-full rounded-md border border-input bg-transparent px-4 py-3 outline-none focus:border-primary"
@@ -595,11 +587,13 @@
                         class="mt-1 w-full rounded-md border border-input bg-background px-4 py-3 outline-none focus:border-primary"
                         data-tsd-source="/src/routes/index.tsx:296:13" required="">
                         <option data-tsd-source="/src/routes/index.tsx:297:15" value="">Select a Service</option>
-                        <option data-tsd-source="/src/routes/index.tsx:297:78">Business Law</option>
+                        <option data-tsd-source="/src/routes/index.tsx:297:78">Criminal Law</option>
+                        <option data-tsd-source="/src/routes/index.tsx:297:78">Civil law</option>
                         <option data-tsd-source="/src/routes/index.tsx:297:78">Family Law</option>
-                        <option data-tsd-source="/src/routes/index.tsx:297:78">Criminal Defense</option>
-                        <option data-tsd-source="/src/routes/index.tsx:297:78">Civil Litigation</option>
-                        <option data-tsd-source="/src/routes/index.tsx:297:78">Real Estate Law</option>
+                        <option data-tsd-source="/src/routes/index.tsx:297:78">Property Law</option>
+                        <option data-tsd-source="/src/routes/index.tsx:297:78">Corporate Law</option>
+                        <option data-tsd-source="/src/routes/index.tsx:297:78">Constitutional Law</option>
+                        <option data-tsd-source="/src/routes/index.tsx:297:78">Tax Law</option>
                     </select></label><label class="block" data-tsd-source="/src/routes/index.tsx:300:11"><span
                         class="text-sm" data-tsd-source="/src/routes/index.tsx:300:36">Message</span><textarea
                         class="mt-1 w-full rounded-md border border-input bg-transparent px-4 py-3 outline-none focus:border-primary"

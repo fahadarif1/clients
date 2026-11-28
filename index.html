@@ -31,31 +31,22 @@
     <main class="bg-background text-foreground overflow-x-hidden" data-tsd-source="/src/routes/index.tsx:67:5">
         
         <!-- Header -->
-  <header class="absolute inset-x-0 top-0 z-50 flex items-center justify-between px-6 py-5 md:px-24">
-
-    <a aria-label="Home" href="#top">
-        <img src="assets/logo-02.png"
-             alt="Advocate Wajahat Ali"
-             width="180"
-             height="60"
-             class="w-[180px] h-[60px] object-contain">
+<header class="site-header">
+    <a aria-label="Home" href="#top" class="site-logo">
+        <img src="assets/logo-02.png" alt="Advocate Wajahat Ali">
     </a>
 
-    <button id="open-menu"
-        class="flex items-center gap-3 font-display text-2xl uppercase cursor-pointer">
+    <button id="open-menu" class="menu-btn">
         Menu
-
-        <svg aria-hidden="true" class="h-6 w-6" fill="none"
-            height="24" stroke="currentColor" stroke-linecap="round"
-            stroke-linejoin="round" stroke-width="2"
-            viewBox="0 0 24 24" width="24">
+        <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round"
+            stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24">
             <path d="M4 5h16"></path>
             <path d="M4 12h16"></path>
             <path d="M4 19h16"></path>
         </svg>
     </button>
-
 </header>
+
 
         <!-- Full-Screen Navigation Menu Overlay (Initially Hidden) -->
         <div id="menu" class="fixed inset-0 z-50 flex flex-col bg-background p-6 md:px-24 py-5 hidden overflow-y-auto">
@@ -787,11 +778,13 @@ function prevReview() {
                         class="mt-1 w-full rounded-md border border-input bg-background px-4 py-3 outline-none focus:border-primary"
                         data-tsd-source="/src/routes/index.tsx:296:13" required="">
                         <option data-tsd-source="/src/routes/index.tsx:297:15" value="">Select a Service</option>
-                        <option data-tsd-source="/src/routes/index.tsx:297:78">Business Law</option>
+                        <option data-tsd-source="/src/routes/index.tsx:297:78">Criminal Law</option>
+                        <option data-tsd-source="/src/routes/index.tsx:297:78">Civil law</option>
                         <option data-tsd-source="/src/routes/index.tsx:297:78">Family Law</option>
-                        <option data-tsd-source="/src/routes/index.tsx:297:78">Criminal Defense</option>
-                        <option data-tsd-source="/src/routes/index.tsx:297:78">Civil Litigation</option>
-                        <option data-tsd-source="/src/routes/index.tsx:297:78">Real Estate Law</option>
+                        <option data-tsd-source="/src/routes/index.tsx:297:78">Property Law</option>
+                        <option data-tsd-source="/src/routes/index.tsx:297:78">Corporate Law</option>
+                        <option data-tsd-source="/src/routes/index.tsx:297:78">Constitutional Law</option>
+                        <option data-tsd-source="/src/routes/index.tsx:297:78">Tax Law</option>
                     </select></label><label class="block" data-tsd-source="/src/routes/index.tsx:300:11"><span
                         class="text-sm" data-tsd-source="/src/routes/index.tsx:300:36">Message</span><textarea
                         class="mt-1 w-full rounded-md border border-input bg-transparent px-4 py-3 outline-none focus:border-primary"
