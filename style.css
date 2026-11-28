@@ -5269,3 +5269,24 @@ section[id] {
         height: 20px;
     }
 }
+@media (max-width: 768px) {
+    .content-area h2 {
+        font-size: 32px !important; /* Phone ke liye clean size */
+        line-height: 1.05 !important;
+    }
+}
+/* Mobile Responsive Headings (768px se choti screens ke liye) */
+@media (max-width: 768px) {
+    h2, .content-area h2 {
+        font-size: 32px !important;
+        line-height: 1.05 !important;
+        word-wrap: break-word;
+    }
+}
+
+/* Bohot chote phones (375px ya us se kam) ke liye */
+@media (max-width: 400px) {
+    h2, .content-area h2 {
+        font-size: 28px !important;
+    }
+}
