@@ -413,7 +413,7 @@
 
   body {
     background-color: var(--color-background);
-    color: var(--color-foreground);
+    color: oklch(0.91 0 0);
   }
 }
 
@@ -2085,7 +2085,7 @@
   }
 
   .text-primary {
-    color: oklch(1 0 0 / 0.54);
+    color: oklch(0.84 0.2 98.58);
   }
 
   .text-primary-foreground {
