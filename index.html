@@ -108,10 +108,22 @@
 
 
 
-        <section class="relative flex min-h-screen flex-col justify-between overflow-hidden"
-            data-tsd-source="/src/routes/index.tsx:87:7" id="top"><img alt="Wajahat Ali, attorney"
-                class="absolute inset-0 h-full w-full object-cover object-right opacity-70"
-                data-tsd-source="/src/routes/index.tsx:88:9" height="1088" src="assets/Hero_11.webp" width="1920" />
+    <section class="relative flex min-h-screen flex-col justify-between overflow-hidden"
+    data-tsd-source="/src/routes/index.tsx:87:7" id="top">
+
+    <picture class="absolute inset-0 h-full w-full">
+        <source
+            media="(max-width: 768px)"
+            srcset="./assets/Hero_Mobile.webp">
+
+        <img
+            alt="Wajahat Ali, attorney"
+            class="h-full w-full object-cover object-right opacity-70"
+            height="1088"
+            src="./assets/Hero_11.webp"
+            width="1920"
+        />
+    </picture>
             <div class="absolute inset-0 hero-shade" data-tsd-source="/src/routes/index.tsx:89:9"></div>
             <div class="relative z-10 flex items-start justify-between px-6 pt-28 md:px-24"
                 data-tsd-source="/src/routes/index.tsx:90:9">
@@ -507,9 +519,7 @@ His experience includes appearances before the High Court, District Courts, and 
                             data-tsd-source="/src/routes/index.tsx:189:67">IP Litigation</span><span
                             class="rounded-full bg-secondary px-3 py-1 text-xs"
                             data-tsd-source="/src/routes/index.tsx:189:67">Trade Secrets</span></div>
-                </a></div><a
-                class="mx-auto mt-14 flex w-fit items-center gap-2 rounded-full border border-primary px-8 py-4 font-semibold uppercase tracking-widest text-primary hover:bg-primary hover:text-primary-foreground"
-                data-tsd-source="/src/routes/index.tsx:193:9" href="#contact">All cases (17)</a>
+                </a></div>
         </section>
         <section class="relative overflow-hidden border-y border-border px-6 py-28 md:px-24"
             data-tsd-source="/src/routes/index.tsx:197:7">
